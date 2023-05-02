@@ -1,4 +1,4 @@
-## Users: Create, Read, Update, & Delete
+## Users: Create, Read, Update, & Delete (session)
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in
