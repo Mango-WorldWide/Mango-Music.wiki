@@ -42,7 +42,9 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the main page.
 
-### Songs
+***
+
+## Songs
 
 * As a logged in user, I want to be able to view all songs.
 * As a logged in user, I should be able to navigate the songs and discover page.
@@ -50,7 +52,9 @@
   * I want to be able to upload songs with the appropriate information for other users to be able to listen to.
   * I should be able to delete my OWN song as well once published.
 
-### Playlists
+***
+
+## Playlists
 
 * As a logged in user, I want to be able to view others playlists as well
 * As a logged in user, I should be able to click on a button to create a modal, in this modal:
@@ -58,14 +62,18 @@
   * I should be able to update songs on my playlist easily as well by an update button.
     * I should also be able to delete songs from the playlist or delete the playlist entirely with 2 separate buttons.
 
+***
 
-### Albums
+
+## Albums
 
 * As a logged in user, I should be able to click on the album cover and it should route me to that album with all the songs listed under the album.
 * As a logged in artist, I want to be able to add a entire album by clicking a button and a modal popping up.
   * If I own the album, I should be able to edit or delete my the album.
 * As a logged in user, I should be able to rate a album and this will effect the overall ratings of the album.
 
-### Likes
+***
+
+## Likes
 
 * As a logged in user, I should be able to like any song .
